@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1 id="inputdata">Nama lo akan berubah!</h1>
+        <button id="buttonnn">Klik disini</button>
+    </div>
+
+
+    <div>
+        <h1 id="angka">0</h1>
+        <button id="tambah">+</button>
+        <button id="kurang">-</button>
+    </div>
+    
+
+    <div> 
+        <h1>To-Do List</h1>
+        <div class="input">
+            <input
+                type="text"
+                id="inputTugas"
+                placeholder="Masukkan Tugas Kamu!"    
+            >
+
+            <button id="tambahTugas">Tambah Tugas</button>
+            <ul id="daftar-tugas"></ul>
+        </div>
+    </div>
+
+    <script>
+        //inputdata
+        const inputdata = document.getElementById("inputdata")
+        const buttonnn = document.getElementById("buttonnn")
+
+        buttonnn.addEventListener("click", () => {
+            inputdata.textContent = "nama gua dika"
+        })
+
+
+        // //Pertambahan dan pengurangan.
+        const angka = document.querySelector("#angka")
+        const Tomboltambah = document.querySelector("#tambah")
+        const Tombolkurang = document.querySelector("#kurang")
+        let count = 0;
+
+        Tomboltambah.addEventListener("click" , () => {
+            count = count + 1;
+            angka.textContent = count
+        })
+        
+        Tombolkurang.addEventListener("click", () => {
+            count = count - 1;
+            angka.textContent = count;
+        })
+
+
+
+        
+        //To-do List
+        const inputTugas = document.querySelector("#inputTugas");
+        const tambahTugas = document.querySelector("#tambahTugas");
+        const daftartugas = document.querySelector("#daftar-tugas");
+
+        tambahTugas.addEventListener("click", () => {
+            const tugas = inputTugas.value;
+
+            if(tugas === "") {
+                alert("Tugas masih kosong!");
+                return;
+            }
+            const li = document.createElement("li");
+
+            li.textContent = tugas;
+
+            daftartugas.appendChild(li);
+
+            inputTugas.value = "";
+        });
+
+
+    </script>
+</html>

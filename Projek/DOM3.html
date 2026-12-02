@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Isi Text ini!</h1>
+    <input id="inputname" type="text" placeholder="Masukkan Nama!">
+    <button id="tombol">Kirim</button>
+
+    <h1 id="Hasil"></h1>
+
+    <script>
+        const inputname = document.getElementById("inputname")
+        const tombol = document.getElementById("tombol")
+        const hasil = document.getElementById("Hasil")
+
+        tombol.addEventListener("click", () => {
+            const nama = inputname.value
+
+            hasil.textContent = "hiii , " + nama + "!";
+        })
+
+    </script>
+
+
+</body>
+</html>

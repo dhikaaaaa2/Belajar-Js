@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="judul">Hello world</h1>
+    <button id="tombol"> ubah judul </button>
+
+
+    <h1 id="hasil">Nama kamu akan berubah!</h1>
+    <input 
+    id="nama"
+    type="text"
+    placeholder="Masukkan nama kamu"
+    >
+    <button id="tomboll">Tekan Tombol!</button>
+
+
+    <h3 id="jdl">hai pyt</h3>
+    <button id="tmbl">klik sini</button>
+
+    <script>
+        const judul = document.getElementById("judul");
+        const tombol = document.getElementById("tombol");
+
+         //tombolPertama
+        tombol.addEventListener("click" ,  () => {
+            judul.textContent = "haii gua dika men!"
+        })
+
+
+
+       
+        const inputNama = document.querySelector("#nama");
+        const tomboll = document.querySelector("#tomboll");
+        const hasil = document.querySelector("#hasil")
+
+         //tombolKedua
+        tomboll.addEventListener("click", () => {
+            hasil.textContent = inputNama.value
+        })
+
+
+        const jdl = document.querySelector("#jdl")
+        const tmbl = document.querySelector("#tmbl")
+
+        tmbl.addEventListener("click", () => {
+            jdl.textContent = "hai"
+        })
+    </script>
+</body>
+</html>
